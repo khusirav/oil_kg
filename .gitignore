@@ -1,0 +1,62 @@
+# Python
+**/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# venv
+kgvenv/
+**/kgvenv/
+.venv/
+venv/
+env/
+
+# Секреты
+.env
+.env.local
+
+# Данные: в репозитории только примеры; остальное — локально
+data/*.csv
+data/*.csv.gz
+data/graph_documents_export.csv
+
+# Необязательные CSV (явный список — те же файлы, что в README)
+data/newsdata_oilpricecom_full.csv
+data/wti_2012_2025_daily_full.csv
+data/deltas_2018_2022_4art.csv
+data/graph_documents_2020_2022.csv
+data/graph_documents_2020_2022_test.csv
+
+# Оставляем в git: data/sample.txt и при необходимости другие маленькие примеры
+!data/sample.txt
+
+# Артефакты пайплайна (пересобираются CLI / plot_data)
+deep_sums_*.csv
+deep_neighbor_count_*.csv
+price_impacts.csv
+props_sum.csv
+prop_vals.csv
+
+# Сгенерированные графики
+*.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE и ОС
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи и временные файлы
+*.log
+*.tmp
